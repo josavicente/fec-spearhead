@@ -1,9 +1,9 @@
-# Centinelas de Ascuagarda
+# Guardia Mareal Akheliana
 
-- [x] Revisar el PDF de Ciudad de la Ceniza y extraer las fotos oficiales.
-- [x] Añadir perfiles, reglas, controles de partida y paleta propia.
-- [x] Comprobar compilación y funcionamiento de la nueva Spearhead.
+- [x] Revisar el PDF de Idoneth y extraer fotografías oficiales.
+- [x] Añadir perfiles, reglas, paleta y recordatorios de partida.
+- [x] Verificar contenido, compilación y funcionamiento.
 
 ## Revisión
 
-Compilación correcta. En navegador se verificaron las fotografías, el cambio de ejército y la persistencia de recordatorios; al limpiar el turno se reinician los usos por turno y se conserva la mejora usada por batalla.
+Compilación correcta. Se contrastaron reglas con el PDF y se verificaron en navegador las imágenes, el bloqueo de Orden regia fuera de ronda 3 y la persistencia separada de usos por turno y por batalla.

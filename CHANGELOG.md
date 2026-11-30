@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Añadida la Guardia Mareal Akheliana de Profundos Idoneth, con perfiles, imágenes y recordatorios de partida.
+
 - Añadidos los Centinelas de Ascuagarda de Ciudades de Sigmar, con perfiles, imágenes y recordatorios de partida.
 
 - La interfaz adopta una paleta de colores específica al seleccionar cada Spearhead.

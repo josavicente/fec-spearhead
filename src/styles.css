@@ -36,3 +36,5 @@
 @media (prefers-reduced-motion:reduce){.app-theme{transition:none}}
 
 .app-theme[data-theme="ashguard-sentinels"]{--page:#1c1b19;--surface:#2b2924;--surface-inset:#211f1c;--line:#61523d;--accent:#e0c393;--muted-accent:#c9b797;--selected:#40392b;--round:#70513e;--round-border:#a8896d;--hero-glow:#67543e;--hero-start:#27251f;--hero-end:#433626;--strip:#302c23;--nav:#27241feb}
+
+.app-theme[data-theme="akhelian-tide-guard"]{--page:#141e20;--surface:#1d3031;--surface-inset:#182829;--line:#3c5a58;--accent:#b9dcd1;--muted-accent:#a5c4ba;--selected:#294640;--round:#34615e;--round-border:#79a69a;--hero-glow:#29605f;--hero-start:#172a2c;--hero-end:#244448;--strip:#233635;--nav:#192b2ceb}
