@@ -1,10 +1,9 @@
-# Enfrentamientos
+# Planes de enfrentamiento
 
-- [x] Crear tácticas para cada pareja de Spearheads distintas en ambos sentidos.
-- [x] Añadir pestaña y selector de rival.
-- [x] Comprobar cobertura al compilar para futuras incorporaciones.
-- [x] Revisar tácticas y verificar navegación y compilación.
+- [x] Ampliar los 30 cruces con despliegue, pantallas, objetivos y ventanas de ataque.
+- [x] Mostrar cada apartado con un título y exigir cobertura al compilar.
+- [x] Contrastar reglas y verificar compilación y presentación.
 
 ## Revisión
 
-Compilación correcta con los 30 cruces dirigidos cubiertos. Selector y consejos comprobados en navegador; la validación de cobertura se ejecuta al iniciar Vite y compilar.
+Compilación correcta con cuatro apartados por cada uno de los 30 cruces; presentación y selección verificadas en navegador. Los planes se adaptan al terreno y a la misión.

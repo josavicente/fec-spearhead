@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Ampliados los enfrentamientos con planes de despliegue, pantallas, objetivos y ventanas de ataque.
+
 - Ampliadas las estrategias de posicionamiento y añadidos consejos específicos para cada enfrentamiento entre Spearheads.
 
 - Organizada la interfaz en pestañas y añadida una pantalla inicial sin Spearhead preseleccionada.
