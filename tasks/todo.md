@@ -1,9 +1,9 @@
-# Identidad y reglas de batalla
+# Nuevas Spearheads
 
-- [x] Mostrar un emblema distinto para cada Spearhead.
-- [x] Reunir las reglas de batalla con las elecciones de regimiento y mejora.
-- [x] Comprobar compilación y cambio de ejército en el navegador.
+- [x] Revisar los PDF y contrastar perfiles y reglas.
+- [x] Añadir Hermandad Vigilante y Guardia del Osario con sus imágenes y controles.
+- [x] Verificar compilación, reglas, selección y persistencia en navegador.
 
 ## Revisión
 
-Compilación correcta. Se comprobó que ambos emblemas cargan y cambian con el ejército, y que las reglas aparecen junto a las elecciones.
+Compilación correcta. Reglas contrastadas con los PDF; imágenes y controles comprobados en navegador. Los delirios disponibles cambian con el regimiento seleccionado.

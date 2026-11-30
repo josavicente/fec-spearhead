@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Añadidas las Spearheads Hermandad Vigilante y Guardia del Osario, con perfiles, fotografías y controles de sus reglas especiales.
+
 - Primera versión de Spearhead Companion con chuletas de Vasallos Carroñeros y la Manada Homicida de Crixxit.
 - Añadidos perfiles con fotografías oficiales, reglas por fase, selección de regimiento y mejora y recordatorios de partida.
 - Incluidos contadores de hazañas y ratas bomba, calculadora de daño para Vasallos y almacenamiento local independiente por ejército.
