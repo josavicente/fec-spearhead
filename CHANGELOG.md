@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Ampliadas las estrategias de posicionamiento y añadidos consejos específicos para cada enfrentamiento entre Spearheads.
+
 - Organizada la interfaz en pestañas y añadida una pantalla inicial sin Spearhead preseleccionada.
 
 - Añadidas estrategias y diagramas orientativos para cada Spearhead y marcadores de habilidades de un solo uso.

@@ -46,3 +46,5 @@
 .reference-tabs{display:flex;gap:4px;overflow-x:auto;margin-top:55px;border-bottom:1px solid var(--line)}.reference-tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:14px 20px;white-space:nowrap;color:#c4b8aa}.reference-tabs button[aria-selected="true"]{border-bottom-color:var(--accent);color:var(--accent);background:var(--selected)}[role="tabpanel"]{padding-top:28px}[role="tabpanel"][hidden]{display:none}
 
 #panel-principal[hidden]{display:none}
+
+.matchup-selector{max-width:560px}.matchup-advice{margin-top:20px}.matchup-advice .eyebrow{margin-bottom:12px}
