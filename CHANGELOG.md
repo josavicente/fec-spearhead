@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Añadidos los Centinelas de Ascuagarda de Ciudades de Sigmar, con perfiles, imágenes y recordatorios de partida.
+
 - La interfaz adopta una paleta de colores específica al seleccionar cada Spearhead.
 
 - Añadidas las Spearheads Hermandad Vigilante y Guardia del Osario, con perfiles, fotografías y controles de sus reglas especiales.

@@ -34,3 +34,5 @@
 .app-theme .stats,.app-theme td,.app-theme th,.app-theme footer{border-color:var(--line)}
 .app-theme button:focus-visible,.app-theme a:focus-visible,.app-theme input:focus-visible,.app-theme select:focus-visible{outline-color:var(--accent)}
 @media (prefers-reduced-motion:reduce){.app-theme{transition:none}}
+
+.app-theme[data-theme="ashguard-sentinels"]{--page:#1c1b19;--surface:#2b2924;--surface-inset:#211f1c;--line:#61523d;--accent:#e0c393;--muted-accent:#c9b797;--selected:#40392b;--round:#70513e;--round-border:#a8896d;--hero-glow:#67543e;--hero-start:#27251f;--hero-end:#433626;--strip:#302c23;--nav:#27241feb}
