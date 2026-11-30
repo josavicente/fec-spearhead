@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- La interfaz adopta una paleta de colores específica al seleccionar cada Spearhead.
+
 - Añadidas las Spearheads Hermandad Vigilante y Guardia del Osario, con perfiles, fotografías y controles de sus reglas especiales.
 
 - Primera versión de Spearhead Companion con chuletas de Vasallos Carroñeros y la Manada Homicida de Crixxit.

@@ -2,7 +2,7 @@
 
 Chuletas de batalla en español para **Vasallos Carroñeros** (Cortes Comecarne) y **Manada Homicida de Crixxit** (Skaven), **Hermandad Vigilante** (Forjados en la Tormenta) y **Guardia del Osario** (Cortes Comecarne). Incluye perfiles, reglas, listas de turno y controles específicos: hazañas y calculadora de daño para Vasallos; ratas bomba y habilidad de regimiento para Skaven; órdenes, Grifocórvido y delirios para las dos nuevas fuerzas. La partida se guarda en el navegador.
 
-La aplicación incluye actualmente **4 Spearheads**. Consulta el [registro de cambios](CHANGELOG.md) para ver las novedades.
+La aplicación incluye actualmente **4 Spearheads**, cada una con una paleta de colores propia. Consulta el [registro de cambios](CHANGELOG.md) para ver las novedades.
 
 ## Desarrollo
 

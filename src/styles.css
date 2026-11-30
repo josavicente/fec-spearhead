@@ -13,3 +13,24 @@
 .crest img{width:80px;height:80px;margin:auto}.crest small{max-width:110px;text-transform:uppercase}
 
 .setup-traits{grid-column:1/-1;scroll-margin-top:70px}.setup-traits .setup-title{margin:8px 0 16px}.setup-traits .rule{background:#1d1d1e}
+
+/* The army controls the palette; the content and saved game state stay independent. */
+.app-theme{--page:#171719;--surface:#242324;--surface-inset:#1d1d1e;--line:#49403a;--accent:#d2b988;--muted-accent:#b9a47e;--selected:#302a26;--round:#793d3e;--round-border:#a46660;--hero-glow:#503234;--hero-start:#231d20;--hero-end:#302124;--strip:#292622;--nav:#1e1d1eeb;min-height:100vh;background:var(--page);transition:background-color .2s ease}
+.app-theme[data-theme="crixxits-killpack"]{--page:#161b17;--surface:#202923;--surface-inset:#19211b;--line:#425548;--accent:#bfd297;--muted-accent:#aabd94;--selected:#303f2a;--round:#415d39;--round-border:#78916b;--hero-glow:#425b34;--hero-start:#19241c;--hero-end:#293b28;--strip:#263024;--nav:#1b251eeb}
+.app-theme[data-theme="vigilant-brotherhood"]{--page:#151b24;--surface:#202b39;--surface-inset:#192431;--line:#465d70;--accent:#e0c88e;--muted-accent:#c8bc9c;--selected:#343d42;--round:#314e69;--round-border:#7894a4;--hero-glow:#3c6382;--hero-start:#172432;--hero-end:#263f57;--strip:#253342;--nav:#1a2532eb}
+.app-theme[data-theme="charnel-guard"]{--page:#1c1917;--surface:#2b2521;--surface-inset:#231e1b;--line:#604c40;--accent:#e0c49b;--muted-accent:#cbb59b;--selected:#49352c;--round:#74483b;--round-border:#aa7a64;--hero-glow:#654438;--hero-start:#2b201d;--hero-end:#49312a;--strip:#342a24;--nav:#27201deb}
+.app-theme .hero{background:radial-gradient(ellipse at 75% 45%,var(--hero-glow),transparent 38%),linear-gradient(115deg,var(--hero-start),var(--hero-end) 58%,var(--page));border-color:var(--line)}
+.app-theme .nav{background:var(--nav);border-color:var(--line)}
+.app-theme article,.app-theme .setup,.app-theme .calculator{background:var(--surface);border-color:var(--line)}
+.app-theme .setup-traits .rule,.app-theme .choice-card,.app-theme select,.app-theme input[type=number]{background:var(--surface-inset);border-color:var(--line)}
+.app-theme .choice-card.selected{background:var(--selected);border-color:var(--accent)}
+.app-theme .round-card{background:var(--round);border-color:var(--round-border)}
+.app-theme .round-card button{border-color:var(--round-border)}
+.app-theme .distance-strip,.app-theme .calc-result{background:var(--strip);border-color:var(--line)}
+.app-theme .eyebrow,.app-theme .selected-timing,.app-theme .distance-strip>span{color:var(--muted-accent)}
+.app-theme .round-card .eyebrow{color:#f5e8d6}
+.app-theme .choice-card b,.app-theme .distance-strip b,.app-theme .calc-result strong,.app-theme .hero-link{color:var(--accent)}
+.app-theme .choice-card input,.app-theme .check input{accent-color:var(--accent)}
+.app-theme .stats,.app-theme td,.app-theme th,.app-theme footer{border-color:var(--line)}
+.app-theme button:focus-visible,.app-theme a:focus-visible,.app-theme input:focus-visible,.app-theme select:focus-visible{outline-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.app-theme{transition:none}}
