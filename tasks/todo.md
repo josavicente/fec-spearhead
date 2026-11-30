@@ -1,9 +1,9 @@
-# Guardia Mareal Akheliana
+# Uso y estrategias
 
-- [x] Revisar el PDF de Idoneth y extraer fotografías oficiales.
-- [x] Añadir perfiles, reglas, paleta y recordatorios de partida.
-- [x] Verificar contenido, compilación y funcionamiento.
+- [x] Vincular marcadores de uso único a las habilidades.
+- [x] Añadir estrategias y diagramas orientativos para cada Spearhead.
+- [x] Verificar contenido, persistencia y compilación.
 
 ## Revisión
 
-Compilación correcta. Se contrastaron reglas con el PDF y se verificaron en navegador las imágenes, el bloqueo de Orden regia fuera de ronda 3 y la persistencia separada de usos por turno y por batalla.
+Compilación correcta; marcadores vinculados al estado existente y sincronización comprobada en navegador. Estrategias y esquemas son orientativos, sujetos a distancias y plan de batalla.

@@ -38,3 +38,7 @@
 .app-theme[data-theme="ashguard-sentinels"]{--page:#1c1b19;--surface:#2b2924;--surface-inset:#211f1c;--line:#61523d;--accent:#e0c393;--muted-accent:#c9b797;--selected:#40392b;--round:#70513e;--round-border:#a8896d;--hero-glow:#67543e;--hero-start:#27251f;--hero-end:#433626;--strip:#302c23;--nav:#27241feb}
 
 .app-theme[data-theme="akhelian-tide-guard"]{--page:#141e20;--surface:#1d3031;--surface-inset:#182829;--line:#3c5a58;--accent:#b9dcd1;--muted-accent:#a5c4ba;--selected:#294640;--round:#34615e;--round-border:#79a69a;--hero-glow:#29605f;--hero-start:#172a2c;--hero-end:#244448;--strip:#233635;--nav:#192b2ceb}
+
+.usage-check{margin-top:12px;color:var(--accent)}
+
+.tactical-diagram{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;padding:24px;margin-bottom:12px;align-items:center}.tactical-diagram h3{font-size:25px;margin:10px 0}.tactical-diagram p{font-size:13px;color:#c4b8aa;line-height:1.6}.tactical-diagram svg{width:100%;height:auto}.diagram-field{fill:var(--surface-inset);stroke:var(--line);stroke-width:2}.diagram-line{stroke:var(--line);stroke-width:1;stroke-dasharray:6 6}.diagram-caption,.diagram-label{fill:#e8e3d8;font:10px 'DM Sans',sans-serif}.diagram-caption{fill:var(--muted-accent);font-size:9px;letter-spacing:1px}.diagram-piece{fill:var(--selected);stroke:var(--accent);stroke-width:2}.diagram-initial{fill:var(--accent);font:700 11px 'DM Sans',sans-serif}@media(max-width:720px){.tactical-diagram{grid-template-columns:1fr}}

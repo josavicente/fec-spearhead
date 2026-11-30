@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Añadidas estrategias y diagramas orientativos para cada Spearhead y marcadores de habilidades de un solo uso.
+
 - Añadida la Guardia Mareal Akheliana de Profundos Idoneth, con perfiles, imágenes y recordatorios de partida.
 
 - Añadidos los Centinelas de Ascuagarda de Ciudades de Sigmar, con perfiles, imágenes y recordatorios de partida.

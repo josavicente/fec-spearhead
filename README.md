@@ -1,6 +1,6 @@
 # Spearhead Companion
 
-Chuletas de batalla en español para **Vasallos Carroñeros** (Cortes Comecarne) y **Manada Homicida de Crixxit** (Skaven), **Hermandad Vigilante** (Forjados en la Tormenta) **Guardia del Osario** (Cortes Comecarne) **Centinelas de Ascuagarda** (Ciudades de Sigmar) y **Guardia Mareal Akheliana** (Profundos Idoneth). Incluye perfiles, reglas, listas de turno y controles específicos: hazañas y calculadora de daño para Vasallos; ratas bomba y habilidad de regimiento para Skaven; órdenes, Grifocórvido, delirios y recordatorios para las demás fuerzas. La partida se guarda en el navegador.
+Chuletas de batalla en español para **Vasallos Carroñeros** (Cortes Comecarne) y **Manada Homicida de Crixxit** (Skaven), **Hermandad Vigilante** (Forjados en la Tormenta) **Guardia del Osario** (Cortes Comecarne) **Centinelas de Ascuagarda** (Ciudades de Sigmar) y **Guardia Mareal Akheliana** (Profundos Idoneth). Incluye perfiles, reglas, estrategias con diagramas orientativos, marcadores de uso, listas de turno y controles específicos: hazañas y calculadora de daño para Vasallos; ratas bomba y habilidad de regimiento para Skaven; órdenes, Grifocórvido, delirios y recordatorios para las demás fuerzas. La partida se guarda en el navegador.
 
 La aplicación incluye actualmente **6 Spearheads**, cada una con una paleta de colores propia. Consulta el [registro de cambios](CHANGELOG.md) para ver las novedades.
 
