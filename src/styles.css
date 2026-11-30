@@ -42,3 +42,7 @@
 .usage-check{margin-top:12px;color:var(--accent)}
 
 .tactical-diagram{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;padding:24px;margin-bottom:12px;align-items:center}.tactical-diagram h3{font-size:25px;margin:10px 0}.tactical-diagram p{font-size:13px;color:#c4b8aa;line-height:1.6}.tactical-diagram svg{width:100%;height:auto}.diagram-field{fill:var(--surface-inset);stroke:var(--line);stroke-width:2}.diagram-line{stroke:var(--line);stroke-width:1;stroke-dasharray:6 6}.diagram-caption,.diagram-label{fill:#e8e3d8;font:10px 'DM Sans',sans-serif}.diagram-caption{fill:var(--muted-accent);font-size:9px;letter-spacing:1px}.diagram-piece{fill:var(--selected);stroke:var(--accent);stroke-width:2}.diagram-initial{fill:var(--accent);font:700 11px 'DM Sans',sans-serif}@media(max-width:720px){.tactical-diagram{grid-template-columns:1fr}}
+
+.reference-tabs{display:flex;gap:4px;overflow-x:auto;margin-top:55px;border-bottom:1px solid var(--line)}.reference-tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:14px 20px;white-space:nowrap;color:#c4b8aa}.reference-tabs button[aria-selected="true"]{border-bottom-color:var(--accent);color:var(--accent);background:var(--selected)}[role="tabpanel"]{padding-top:28px}[role="tabpanel"][hidden]{display:none}
+
+#panel-principal[hidden]{display:none}

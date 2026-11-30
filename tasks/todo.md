@@ -1,9 +1,9 @@
-# Uso y estrategias
+# Pestaña principal
 
-- [x] Vincular marcadores de uso único a las habilidades.
-- [x] Añadir estrategias y diagramas orientativos para cada Spearhead.
-- [x] Verificar contenido, persistencia y compilación.
+- [x] Mantener batalla, reglas y turno en Principal.
+- [x] Iniciar sin Spearhead seleccionada.
+- [x] Verificar selección y pestañas.
 
 ## Revisión
 
-Compilación correcta; marcadores vinculados al estado existente y sincronización comprobada en navegador. Estrategias y esquemas son orientativos, sujetos a distancias y plan de batalla.
+Compilación correcta; navegador comprobó el inicio sin selección, Principal por defecto y cambio a Estrategias.

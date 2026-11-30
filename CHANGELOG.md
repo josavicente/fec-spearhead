@@ -2,6 +2,8 @@
 
 ## 2026-11-30
 
+- Organizada la interfaz en pestañas y añadida una pantalla inicial sin Spearhead preseleccionada.
+
 - Añadidas estrategias y diagramas orientativos para cada Spearhead y marcadores de habilidades de un solo uso.
 
 - Añadida la Guardia Mareal Akheliana de Profundos Idoneth, con perfiles, imágenes y recordatorios de partida.
